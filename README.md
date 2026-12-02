@@ -1,8 +1,2 @@
-# AquaWatch Rosario
-Capstone 1 WASH decision support prototype.
-
-## Deploy
-Create repository `aquawatch-rosario-wash`, upload all files from this archive directly into the root, commit to `main`. In Streamlit Community Cloud select the repository, branch `main`, main file `app.py`. Python 3.12 is recommended. Local: `pip install -r requirements.txt` then `streamlit run app.py`. The CSVs are embedded in app.py as a fallback-independent baseline; upload authorized updated aggregate data via the sidebar.
-
-## Data limitations
-The baseline is the supplied preliminary PSA extract, not independently reverified in this rebuild. Missing WASH, disease and coordinates are intentionally blank. No synthetic health data is included. See Data sources in the dashboard. Correlations use 499 unrestricted permutations; Moran’s I uses 999 permutations with inverse-distance weights; standardized spatial K-means uses 20 initializations and silhouette evaluation. These are exploratory, not causal or clinical conclusions. Only publish approved aggregate records.
+# AquaWatch Rosario 2.0
+Replace app.py and requirements.txt at the root of the existing GitHub repository. Main file path: app.py. Python 3.12 recommended. Embedded demonstration and preliminary baseline datasets; no external CSV required. Demo mode is the default and explicitly labeled. Research upload mode requires authorized aggregate records. Thresholds are illustrative and not official standards. Point map uses supplied simulated coordinates in demo mode. No live deployment was performed here.
